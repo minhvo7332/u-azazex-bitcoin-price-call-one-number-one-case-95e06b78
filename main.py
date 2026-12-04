@@ -5,6 +5,7 @@ the same bytes on every run. No network, no clock, no randomness, no
 input files -- the call is a fixed, researched forecast.
 
 Call: BTC $51,900 at 21:00 WIB (14:00 UTC) on 5 December 2026.
+Rebuilt 4 Dec 2026: the call and the reasoning are unchanged; this rewrite only re-authors the file in a recorded session.
 Research (4 Dec 2026, ~11:00 +07): BTC ~$52.3-52.9k after the 3 Dec
 flush to $50,903 (-14% intraday, lowest since Aug 2024), RSI 17.4
 (extremely oversold), $2.6B liquidations on the NSA/CISA post-quantum
